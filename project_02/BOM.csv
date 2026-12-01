@@ -1,0 +1,15 @@
+Designator,Quantity,Manufacturer,MPN,Description,Mount,MacroFab
+U2,1,BeagleBoard.org,PocketBeagle,"PocketBeagle, plugs into two 2x18 sockets on the back (sockets: 2x Sullins PPTC182LFBN-RC)",Through-hole,DNP
+DS1,1,Adafruit,878,"0.56 in 4-digit 7-segment display with HT16K33 I2C backpack",Through-hole,DNP
+U1,1,Texas Instruments,SN74AHCT1G125DBVR,"Single bus buffer, 5V, TTL-level input, SOT-23-5 (3.3V to 5V level shifter)",SMT,Place
+"R1, R2, R3",3,Yageo,RC0603FR-071KL,"Resistor, 1k, 1%, 0603 (button pull-ups)",SMT,Place (house part)
+R4,1,Yageo,RC0603FR-07330RL,"Resistor, 330 ohm, 1%, 0603 (LED data series)",SMT,Place (house part)
+C2,1,Samsung,CL10B104KB8NNNC,"Capacitor, 0.1 uF, 50V, X7R, 0603 (U1 decoupling)",SMT,Place (house part)
+C1,1,Panasonic,ECA-1AM102,"Capacitor, aluminum electrolytic, 1000 uF, 10V, radial 10 mm",Through-hole,DNP
+SW1,1,EDES301 kit,12 mm tactile switch,"Tactile push button, 12 mm, 4-pin (start / mode)",Through-hole,DNP
+RV1,1,EDES301 kit,PO90S 10k,"Panel potentiometer, 10k (difficulty)",Through-hole,DNP
+LS1,1,CUI Devices,CEM-1203(42),"Buzzer, 12 mm, 6.5 mm pin pitch (PWM driven)",Through-hole,DNP
+"J1, J2",2,On Shore Technology,OSTTE020161,"Terminal block, 2 position, 3.5 mm pitch (arcade buttons)",Through-hole,DNP
+J3,1,On Shore Technology,OSTTE030161,"Terminal block, 3 position, 3.5 mm pitch (LED strip: 5V, DIN, GND)",Through-hole,DNP
+"H1, H2, H3, H4",4,n/a,n/a,"Mounting hole, 0.125 in, non-plated (no part)",n/a,n/a
+"FID1, FID2, FID3",3,n/a,n/a,"Fiducial, 40 mil copper dot (no part)",n/a,n/a

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Tug_of_War")(type "KiCad")(uri "${KIPRJMOD}/Tug_of_War.kicad_sym")(options "")(descr "Reaction Tug-of-War project library"))
+)
